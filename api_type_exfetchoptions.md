@@ -28,7 +28,7 @@ interface ExFetchOptions {
 }
 ```
 
-> **🔗 Link:**
+> **↗️ Reference:**
 >
 > - [`EventEmitter`](https://nodejs.org/dist/latest/docs/api/events.html#class-eventemitter)
 > - [`ExFetchEventName`](./api_type_exfetcheventname)

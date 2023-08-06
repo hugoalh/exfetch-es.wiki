@@ -1,3 +1,5 @@
+[exfetchoptions]: ./api_type_exfetchoptions
+
 # `ExFetch`
 
 - **Type:** Class
@@ -15,9 +17,9 @@ Extend `fetch`.
   
   - **Parameter `options`:** Options.
 
-> **🔗 Link:**
+> **↗️ Reference:**
 >
-> - [`ExFetchOptions`](./api_type_exfetchoptions)
+> - [`ExFetchOptions`][exfetchoptions]
 
 ## Instance Method
 
@@ -46,7 +48,7 @@ Extend `fetch`.
   - **Parameter `optionsOverride`:** Options.
   - **Return:** Responses.
 
-> **🔗 Link:**
+> **↗️ Reference:**
 >
 > - [`ExFetchPaginateOptions`](./api_type_exfetchpaginateoptions)
 
@@ -65,9 +67,9 @@ Extend `fetch`.
   - **Parameter `options`:** Options.
   - **Return:** Response.
 
-> **🔗 Link:**
+> **↗️ Reference:**
 >
-> - [`ExFetchOptions`](./api_type_exfetchoptions)
+> - [`ExFetchOptions`][exfetchoptions]
 
 ### `fetchPaginate`
 
@@ -82,6 +84,6 @@ Extend `fetch`.
   - **Parameter `options`:** Options.
   - **Return:** Responses.
 
-> **🔗 Link:**
+> **↗️ Reference:**
 >
-> - [`ExFetchOptions`](./api_type_exfetchoptions)
+> - [`ExFetchOptions`][exfetchoptions]

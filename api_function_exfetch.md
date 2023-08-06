@@ -16,6 +16,6 @@
   - **Parameter `options`:** Options.
   - **Return:** Response.
 
-> **🔗 Link:**
+> **↗️ Reference:**
 >
 > - [`ExFetchOptions`](./api_type_exfetchoptions)
