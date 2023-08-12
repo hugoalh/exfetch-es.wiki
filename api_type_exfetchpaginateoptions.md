@@ -18,7 +18,7 @@ interface ExFetchPaginateOptions {
    */
   linkUpNextPage?: (currentURL: URL, currentHeaderLink: HTTPHeaderLink) => URL;
   /**
-   * Pause between pages resource request, by milliseconds.
+   * Amount of time to pause between pages resource request, by milliseconds.
    * @default 0 // (Disable)
    */
   pause?: number;
