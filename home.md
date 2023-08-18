@@ -12,4 +12,4 @@ exFetch (Deno) is a Deno module to extend `fetch`.
 | 👎 | **Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version. |
 | ❌ | **Removed:** This is officially removed, will throw error in the latest version. |
 
-To report documentation issues, please [create an issue in here](https://github.com/hugoalh-studio/exfetch-deno/issues?q=label%3A%22Type%2FDocumentation+%F0%9F%93%9A%22).
+To report documentation issues, please [create an issue in here](https://github.com/hugoalh-studio/exfetch-deno/issues?q=label%3A%22Type%2FDocumentation+%F0%9F%93%93%22).
