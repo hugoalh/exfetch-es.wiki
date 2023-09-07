@@ -1,5 +1,7 @@
 # [exFetch (Deno) Documentation](./)
 
+> **⚠️️ Important:** This documentation is deprecated and freeze at v0.1.3. For the latest documentation, please visit [the repository](https://github.com/hugoalh-studio/exfetch-deno) for more information.
+
 ## Guide
 
 - [Getting Started](./guide_gettingstarted)

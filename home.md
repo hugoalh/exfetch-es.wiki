@@ -4,6 +4,8 @@ Welcome to the official documentation for exFetch (Deno)!
 
 exFetch (Deno) is a Deno module to extend `fetch`.
 
+> **⚠️️ Important:** This documentation is deprecated and freeze at v0.1.3. For the latest documentation, please visit [the repository](https://github.com/hugoalh-studio/exfetch-deno) for more information.
+
 | **Legend** | **Description** |
 |:-:|:--|
 | ✍ | **Draft:** This is in draft, maybe available in the future version. |
